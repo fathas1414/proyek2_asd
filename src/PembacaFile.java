@@ -113,7 +113,9 @@ public class PembacaFile {
                 }
 
                 int titikDua = baris.indexOf(':');
-                if (titikDua >= 0) baris = baris.substring(titikDua + 1).trim();
+                int samaDengan = baris.indexOf('=');
+                int pemisahLabel = (titikDua >= 0) ? titikDua : samaDengan;
+                if (pemisahLabel >= 0) baris = baris.substring(pemisahLabel + 1).trim();
 
                 String[] token = pecahKolom(baris);
                 for (int i = 0; i < token.length; i++) {
