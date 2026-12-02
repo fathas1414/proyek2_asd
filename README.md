@@ -4,12 +4,12 @@ Program ini dibuat untuk memenuhi tugas Proyek 2 mata kuliah Algoritma dan Struk
 
 Seluruh struktur data utama di dalam program ini, mulai dari *linked list* hingga graf prasyarat, diimplementasikan secara mandiri tanpa menggunakan koleksi bawaan Java seperti `TreeMap`, `TreeSet`, ataupun `ArrayList`.
 
-## Anggota Kelompok
+## Anggota Kelompok & Pembagian Tugas
 
-* Sulthan Fathan Albany (255150707111076)
-* Nadya Aurelly Putri (255150700111036)
-* Mohammed Ilham (255150707111086)
-* Talitha Althaf Nugroho (255150700111044)
+* **Sulthan Fathan Albany (255150707111076)**: Struktur data inti (`Matakuliah.java`, `DaftarTaut.java`, `GrafPrasyarat.java`)
+* **Nadya Aurelly Putri (255150700111036)**: Pembaca file & data mahasiswa (`PembacaFile.java`, `DataMahasiswa.java`)
+* **Mohammed Ilham (255150707111086)**: Algoritma rekomendasi (`Rekomendasi.java`)
+* **Talitha Althaf Nugroho (255150700111044)**: Program utama, output, pengujian, laporan (`Main.java`, `UjiSistem.java`, `README.md`, `laporan/`)
 
 ## Struktur Proyek
 
